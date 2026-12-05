@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="100%" height="100%" role="img" aria-label="ALETHIA — Independent WebGL & 3D Browser Game Developer">
+  <defs>
+    <linearGradient id="pBgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f6f2"/>
+      <stop offset="65%" stop-color="#efede6"/>
+      <stop offset="100%" stop-color="#f5ecee"/>
+    </linearGradient>
+    <linearGradient id="pAccentLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e00d2f"/>
+      <stop offset="55%" stop-color="#ff1438"/>
+      <stop offset="100%" stop-color="#008fa3"/>
+    </linearGradient>
+    <pattern id="pGridLight" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#111216" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="230" rx="6" fill="url(#pBgLight)"/>
+  <rect width="1200" height="230" rx="6" fill="url(#pGridLight)"/>
+  <rect x="1" y="1" width="1198" height="228" rx="5" fill="none" stroke="#d5d2c8" stroke-width="2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M22 40 V22 H40 M1160 22 H1178 V40 M22 190 V208 H40 M1160 208 H1178 V190" fill="none" stroke="#e00d2f" stroke-width="2"/>
+
+  <!-- Left Accent Bar -->
+  <rect x="60" y="54" width="4" height="122" fill="#e00d2f"/>
+
+  <!-- Eyebrow -->
+  <text x="82" y="74" fill="#007b8c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="3.5">INDIE GAME STUDIO  //  REAL-TIME WEBGL  //  AGENTIC AI ENGINEERING</text>
+
+  <!-- Handle -->
+  <text x="80" y="132" fill="#0c0e14" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="6">ALETHIA</text>
+
+  <!-- Rule -->
+  <rect x="82" y="148" width="300" height="2" fill="url(#pAccentLight)"/>
+
+  <!-- Tagline -->
+  <text x="82" y="175" fill="#4b5362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">HIGH-FPS PROCEDURAL BROWSER GAMES · ZERO-BLOAT ARCHITECTURE</text>
+
+  <!-- Minimalist Geometric Emblem -->
+  <g transform="translate(1065, 115)">
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#008fa3" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#111216" stroke-opacity="0.1" stroke-width="1"/>
+    <polygon points="0,-46 34,-7 0,48 -34,-7" fill="#e00d2f"/>
+    <polygon points="0,-46 34,-7 0,5" fill="#ff4766"/>
+    <polygon points="0,5 34,-7 0,48" fill="#8a0019"/>
+    <polygon points="0,-46 0,5 -34,-7" fill="#ff758c" opacity="0.9"/>
+  </g>
+</svg>
